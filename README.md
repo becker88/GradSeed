@@ -1,6 +1,6 @@
 # GradSeed
 
-![GradSeed logo](docs/gradseed-logo.png)
+![GradSeed logo](docs/GradSeed logo on pale mint background.png)
 
 **Deep learning from first principles.**
 
