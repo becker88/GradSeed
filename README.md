@@ -7,6 +7,9 @@
 GradSeed is a lightweight Python library project for learning how deep learning works. It starts with tensor operations and automatic differentiation, then builds toward trainable neural networks. The goal is to make each step of training easy to follow, from the forward pass to the parameter update.
 
 **Launch on 4th March 2027**
+<!-- Replace YOUR-GITHUB-USERNAME with the account that owns the GradSeed repository, or paste the URL from Settings → Pages. -->
+[Visit the GradSeed website](https://YOUR-GITHUB-USERNAME.github.io/gradseed/)
+
 
 ## Planned modules
 
