@@ -8,7 +8,7 @@ GradSeed is a lightweight Python library project for learning how deep learning 
 
 **Launch on 4th March 2027**
 <!-- Replace YOUR-GITHUB-USERNAME with the account that owns the GradSeed repository, or paste the URL from Settings → Pages. -->
-[Visit the GradSeed website](https://YOUR-GITHUB-USERNAME.github.io/gradseed/)
+[Visit the GradSeed website](https://becker88.github.io/GradSeed/#roadmap)
 
 
 ## Planned modules
